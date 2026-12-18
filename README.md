@@ -1,5 +1,7 @@
 # Web + API test framework (pytest, Selenium, requests)
 
+[![tests](https://github.com/ahmed-abdulaziz-sayed/portfolio-web-api/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-abdulaziz-sayed/portfolio-web-api/actions/workflows/tests.yml)
+
 A small, working test project: four API tests against a public demo API and two browser tests against a public demo shop, run by pytest, with a GitHub Actions workflow that runs everything on every push.
 
 It is a sample project. Both targets are public demos (the API is [restful-booker](https://restful-booker.herokuapp.com/apidoc/index.html), the shop is [saucedemo](https://www.saucedemo.com)), and the credentials used are the demo ones those sites publish. There is no employer, customer or production code or data in here.
